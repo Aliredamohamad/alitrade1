@@ -1,0 +1,2 @@
+# Rari Scanner 2.0
+Android document scanner. JPEG gallery export, PDF and image-based Word DOCX, Arabic interface, dark/light/system appearance. Requires Google Play services document scanner. The Actions build produces an installable debug APK. External scanning interface appearance is controlled by Google Play services.

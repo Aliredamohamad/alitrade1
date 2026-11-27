@@ -1,0 +1,25 @@
+<resources>
+  <style name="ScannerLaunch" parent="android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">#000000</item>
+    <item name="android:statusBarColor">#000000</item>
+    <item name="android:navigationBarColor">#000000</item>
+    <item name="android:windowLightStatusBar">false</item>
+    <item name="android:windowLightNavigationBar">false</item>
+  </style>
+  <style name="ScannerDark" parent="android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">#000000</item>
+    <item name="android:colorAccent">#A9C0FF</item>
+    <item name="android:statusBarColor">#000000</item>
+    <item name="android:navigationBarColor">#000000</item>
+    <item name="android:windowLightStatusBar">false</item>
+    <item name="android:windowLightNavigationBar">false</item>
+  </style>
+  <style name="ScannerLight" parent="android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:windowBackground">#F3F6FC</item>
+    <item name="android:colorAccent">#244BBD</item>
+    <item name="android:statusBarColor">#F3F6FC</item>
+    <item name="android:navigationBarColor">#F3F6FC</item>
+    <item name="android:windowLightStatusBar">true</item>
+    <item name="android:windowLightNavigationBar">true</item>
+  </style>
+</resources>
